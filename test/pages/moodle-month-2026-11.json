@@ -1,0 +1,405 @@
+[
+ {
+  "data": {
+   "courseid": 1,
+   "view": "month",
+   "weeks": [
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 1,
+       "timestamp": 1793471400
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 2,
+       "timestamp": 1793557800
+      },
+      {
+       "events": [
+        {
+         "id": 5006,
+         "name": "In-Class Learning and Activities for Week 13 is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1793683800,
+         "timesort": 1793683800,
+         "overdue": false,
+         "course": {
+          "fullname": "Systems Programming",
+          "id": 801,
+          "shortname": "CSE407 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9005",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793683800",
+         "isactionevent": true
+        },
+        {
+         "id": 5007,
+         "name": "Assignment 2: Routing is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1793730540,
+         "timesort": 1793730540,
+         "overdue": false,
+         "course": {
+          "fullname": "Computer Networks",
+          "id": 804,
+          "shortname": "CSE332_Section-1_Monsoon-2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9006",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793730540",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 3,
+       "timestamp": 1793644200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 4,
+       "timestamp": 1793730600
+      },
+      {
+       "events": [
+        {
+         "id": 5008,
+         "name": "Problem Set 6 is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1793878200,
+         "timesort": 1793878200,
+         "overdue": false,
+         "course": {
+          "fullname": "Probability and Random Processes",
+          "id": 806,
+          "shortname": "MAT277 Section 3 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9007",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793878200",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 5,
+       "timestamp": 1793817000
+      },
+      {
+       "events": [
+        {
+         "id": 5009,
+         "name": "Quiz 2 opens",
+         "modulename": "quiz",
+         "eventtype": "open",
+         "timestart": 1793937600,
+         "timesort": 1793937600,
+         "overdue": false,
+         "course": {
+          "fullname": "Systems Programming",
+          "id": 801,
+          "shortname": "CSE407 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/quiz/view.php?id=9008",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793937600",
+         "isactionevent": false
+        },
+        {
+         "id": 5010,
+         "name": "Quiz 2 closes",
+         "modulename": "quiz",
+         "eventtype": "close",
+         "timestart": 1793938800,
+         "timesort": 1793938800,
+         "overdue": false,
+         "course": {
+          "fullname": "Systems Programming",
+          "id": 801,
+          "shortname": "CSE407 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/quiz/view.php?id=9009",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793938800",
+         "isactionevent": false
+        }
+       ],
+       "hasevents": true,
+       "mday": 6,
+       "timestamp": 1793903400
+      },
+      {
+       "events": [
+        {
+         "id": 5011,
+         "name": "Prototype Review is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1794025800,
+         "timesort": 1794025800,
+         "overdue": false,
+         "course": {
+          "fullname": "Design Thinking Studio",
+          "id": 807,
+          "shortname": "ENR215DIMM26"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9010",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794025800",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 7,
+       "timestamp": 1793989800
+      },
+      {
+       "events": [
+        {
+         "id": 5012,
+         "name": "Term Project Proposal is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1794162540,
+         "timesort": 1794162540,
+         "overdue": false,
+         "course": {
+          "fullname": "Machine Learning",
+          "id": 805,
+          "shortname": "CSE350 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9011",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794162540",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 8,
+       "timestamp": 1794076200
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 9,
+       "timestamp": 1794162600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 10,
+       "timestamp": 1794249000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 11,
+       "timestamp": 1794335400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 12,
+       "timestamp": 1794421800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 13,
+       "timestamp": 1794508200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 14,
+       "timestamp": 1794594600
+      },
+      {
+       "events": [
+        {
+         "id": 5013,
+         "name": "Essay 2 is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1794767340,
+         "timesort": 1794767340,
+         "overdue": false,
+         "course": {
+          "fullname": "Writing and Reasoning",
+          "id": 808,
+          "shortname": "FAC121 Section 4 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9012",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794767340",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 15,
+       "timestamp": 1794681000
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 16,
+       "timestamp": 1794767400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 17,
+       "timestamp": 1794853800
+      },
+      {
+       "events": [
+        {
+         "id": 5014,
+         "name": "OS Project: Scheduler is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1795026540,
+         "timesort": 1795026540,
+         "overdue": false,
+         "course": {
+          "fullname": "Systems Programming",
+          "id": 801,
+          "shortname": "CSE407 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9013",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795026540",
+         "isactionevent": true
+        }
+       ],
+       "hasevents": true,
+       "mday": 18,
+       "timestamp": 1794940200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 19,
+       "timestamp": 1795026600
+      },
+      {
+       "events": [
+        {
+         "id": 5015,
+         "name": "Term Project Report is due",
+         "modulename": "assign",
+         "eventtype": "due",
+         "timestart": 1795199340,
+         "timesort": 1795199340,
+         "overdue": false,
+         "course": {
+          "fullname": "Machine Learning",
+          "id": 805,
+          "shortname": "CSE350 Section 1 Monsoon 2026"
+         },
+         "url": "https://lms.example.edu/mod/assign/view.php?id=9014",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795199340",
+         "isactionevent": true
+        },
+        {
+         "id": 5016,
+         "name": "Library books return",
+         "modulename": "",
+         "eventtype": "site",
+         "timestart": 1795177800,
+         "timesort": 1795177800,
+         "overdue": false,
+         "url": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
+         "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
+         "isactionevent": false
+        }
+       ],
+       "hasevents": true,
+       "mday": 20,
+       "timestamp": 1795113000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 21,
+       "timestamp": 1795199400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 22,
+       "timestamp": 1795285800
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 23,
+       "timestamp": 1795372200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 24,
+       "timestamp": 1795458600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 25,
+       "timestamp": 1795545000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 26,
+       "timestamp": 1795631400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 27,
+       "timestamp": 1795717800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 28,
+       "timestamp": 1795804200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 29,
+       "timestamp": 1795890600
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 30,
+       "timestamp": 1795977000
+      }
+     ]
+    }
+   ]
+  },
+  "error": false
+ }
+]

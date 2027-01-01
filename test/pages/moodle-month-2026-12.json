@@ -1,0 +1,217 @@
+[
+ {
+  "data": {
+   "courseid": 1,
+   "view": "month",
+   "weeks": [
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 1,
+       "timestamp": 1796063400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 2,
+       "timestamp": 1796149800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 3,
+       "timestamp": 1796236200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 4,
+       "timestamp": 1796322600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 5,
+       "timestamp": 1796409000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 6,
+       "timestamp": 1796495400
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 7,
+       "timestamp": 1796581800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 8,
+       "timestamp": 1796668200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 9,
+       "timestamp": 1796754600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 10,
+       "timestamp": 1796841000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 11,
+       "timestamp": 1796927400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 12,
+       "timestamp": 1797013800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 13,
+       "timestamp": 1797100200
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 14,
+       "timestamp": 1797186600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 15,
+       "timestamp": 1797273000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 16,
+       "timestamp": 1797359400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 17,
+       "timestamp": 1797445800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 18,
+       "timestamp": 1797532200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 19,
+       "timestamp": 1797618600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 20,
+       "timestamp": 1797705000
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 21,
+       "timestamp": 1797791400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 22,
+       "timestamp": 1797877800
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 23,
+       "timestamp": 1797964200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 24,
+       "timestamp": 1798050600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 25,
+       "timestamp": 1798137000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 26,
+       "timestamp": 1798223400
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 27,
+       "timestamp": 1798309800
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 28,
+       "timestamp": 1798396200
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 29,
+       "timestamp": 1798482600
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 30,
+       "timestamp": 1798569000
+      },
+      {
+       "events": [],
+       "hasevents": false,
+       "mday": 31,
+       "timestamp": 1798655400
+      }
+     ]
+    }
+   ]
+  },
+  "error": false
+ }
+]

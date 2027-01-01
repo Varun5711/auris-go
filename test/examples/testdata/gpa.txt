@@ -1,0 +1,9 @@
+36 of 50 so far, every mark has its part: true
+A  needs 98%: miracle
+A- needs 88%: hard
+B+ needs 78%: hard
+B  needs 68%: doable
+B- needs 58%: doable
+C+ needs 48%: easy
+C  needs 38%: easy
+D  needs 8%: easy

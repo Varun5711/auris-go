@@ -1,0 +1,269 @@
+[
+ {
+  "id": 5001,
+  "name": "Assignment 1: Sockets is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1791570540,
+  "timesort": 1791570540,
+  "overdue": false,
+  "course": {
+   "fullname": "Computer Networks",
+   "id": 804,
+   "shortname": "CSE332_Section-1_Monsoon-2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9000",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791570540",
+  "isactionevent": true
+ },
+ {
+  "id": 5002,
+  "name": "Quiz 1 opens",
+  "modulename": "quiz",
+  "eventtype": "open",
+  "timestart": 1791777600,
+  "timesort": 1791777600,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9001",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791777600",
+  "isactionevent": false
+ },
+ {
+  "id": 5003,
+  "name": "Quiz 1 closes",
+  "modulename": "quiz",
+  "eventtype": "close",
+  "timestart": 1791778800,
+  "timesort": 1791778800,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9002",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791778800",
+  "isactionevent": false
+ },
+ {
+  "id": 5004,
+  "name": "Essay 1 is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1792348140,
+  "timesort": 1792348140,
+  "overdue": false,
+  "course": {
+   "fullname": "Writing and Reasoning",
+   "id": 808,
+   "shortname": "FAC121 Section 4 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9003",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1792348140",
+  "isactionevent": true
+ },
+ {
+  "id": 5005,
+  "name": "Problem Set 5 is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1793359800,
+  "timesort": 1793359800,
+  "overdue": false,
+  "course": {
+   "fullname": "Probability and Random Processes",
+   "id": 806,
+   "shortname": "MAT277 Section 3 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9004",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793359800",
+  "isactionevent": true
+ },
+ {
+  "id": 5006,
+  "name": "In-Class Learning and Activities for Week 13 is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1793683800,
+  "timesort": 1793683800,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9005",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793683800",
+  "isactionevent": true
+ },
+ {
+  "id": 5007,
+  "name": "Assignment 2: Routing is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1793730540,
+  "timesort": 1793730540,
+  "overdue": false,
+  "course": {
+   "fullname": "Computer Networks",
+   "id": 804,
+   "shortname": "CSE332_Section-1_Monsoon-2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9006",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793730540",
+  "isactionevent": true
+ },
+ {
+  "id": 5008,
+  "name": "Problem Set 6 is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1793878200,
+  "timesort": 1793878200,
+  "overdue": false,
+  "course": {
+   "fullname": "Probability and Random Processes",
+   "id": 806,
+   "shortname": "MAT277 Section 3 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9007",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793878200",
+  "isactionevent": true
+ },
+ {
+  "id": 5009,
+  "name": "Quiz 2 opens",
+  "modulename": "quiz",
+  "eventtype": "open",
+  "timestart": 1793937600,
+  "timesort": 1793937600,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9008",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793937600",
+  "isactionevent": false
+ },
+ {
+  "id": 5010,
+  "name": "Quiz 2 closes",
+  "modulename": "quiz",
+  "eventtype": "close",
+  "timestart": 1793938800,
+  "timesort": 1793938800,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9009",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793938800",
+  "isactionevent": false
+ },
+ {
+  "id": 5011,
+  "name": "Prototype Review is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1794025800,
+  "timesort": 1794025800,
+  "overdue": false,
+  "course": {
+   "fullname": "Design Thinking Studio",
+   "id": 807,
+   "shortname": "ENR215DIMM26"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9010",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794025800",
+  "isactionevent": true
+ },
+ {
+  "id": 5012,
+  "name": "Term Project Proposal is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1794162540,
+  "timesort": 1794162540,
+  "overdue": false,
+  "course": {
+   "fullname": "Machine Learning",
+   "id": 805,
+   "shortname": "CSE350 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9011",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794162540",
+  "isactionevent": true
+ },
+ {
+  "id": 5013,
+  "name": "Essay 2 is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1794767340,
+  "timesort": 1794767340,
+  "overdue": false,
+  "course": {
+   "fullname": "Writing and Reasoning",
+   "id": 808,
+   "shortname": "FAC121 Section 4 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9012",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794767340",
+  "isactionevent": true
+ },
+ {
+  "id": 5014,
+  "name": "OS Project: Scheduler is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1795026540,
+  "timesort": 1795026540,
+  "overdue": false,
+  "course": {
+   "fullname": "Systems Programming",
+   "id": 801,
+   "shortname": "CSE407 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9013",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795026540",
+  "isactionevent": true
+ },
+ {
+  "id": 5015,
+  "name": "Term Project Report is due",
+  "modulename": "assign",
+  "eventtype": "due",
+  "timestart": 1795199340,
+  "timesort": 1795199340,
+  "overdue": false,
+  "course": {
+   "fullname": "Machine Learning",
+   "id": 805,
+   "shortname": "CSE350 Section 1 Monsoon 2026"
+  },
+  "url": "https://lms.example.edu/mod/assign/view.php?id=9014",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795199340",
+  "isactionevent": true
+ },
+ {
+  "id": 5016,
+  "name": "Library books return",
+  "modulename": "",
+  "eventtype": "site",
+  "timestart": 1795177800,
+  "timesort": 1795177800,
+  "overdue": false,
+  "url": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
+  "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
+  "isactionevent": false
+ }
+]
