@@ -45,8 +45,8 @@ func TestStand(t *testing.T) {
 		budget, left, recover  int
 		verdict                attendance.Verdict
 	}{
-		{"41 of 54 is safe with none left", 41, 13, 54, 0, 13, 0, 0, attendance.No},
-		{"one more class doesn't buy a skip", 41, 13, 54, 1, 13, 0, 0, attendance.No},
+		{"45 of 59 is safe with none left", 45, 14, 59, 0, 14, 0, 0, attendance.No},
+		{"one more class doesn't buy a skip", 43, 14, 57, 1, 14, 0, 0, attendance.No},
 		{"below, with 3 in a row to be back", 6, 3, 9, 3, 2, 0, 3, attendance.No},
 		{"exactly 75%", 39, 13, 52, 0, 13, 0, 0, attendance.No},
 		{"the last one", 17, 6, 23, 6, 7, 1, 1, attendance.Last},
@@ -60,8 +60,8 @@ func TestStand(t *testing.T) {
 			t.Errorf("%s: budget %d, left %d, recover %d, %s; want %d, %d, %d, %s", c.name, s.Budget, s.Left, s.Recover, s.Verdict(), c.budget, c.left, c.recover, c.verdict)
 		}
 	}
-	if p := attendance.Stand(campus.Attendance{Present: 41, Absent: 13, Total: 54}, 0, rule).AfterSkipping(0); math.Round(p*100) != 7593 {
-		t.Errorf("41 of 54 = %.2f%%, want 75.93%%", p)
+	if p := attendance.Stand(campus.Attendance{Present: 45, Absent: 14, Total: 59}, 0, rule).AfterSkipping(0); math.Round(p*100) != 7627 {
+		t.Errorf("45 of 59 = %.2f%%, want 76.27%%", p)
 	}
 }
 

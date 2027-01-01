@@ -38,8 +38,8 @@ func TestReadAttendanceRefusesWhatItCantRead(t *testing.T) {
 	for name, page := range map[string]string{
 		"empty":          `<main></main>`,
 		"signed out":     `<main><h2>Sign in to your account</h2></main>`,
-		"no counts":      `<main><div><h4>CSE407</h4><p>75.9%</p></div></main>`,
-		"doesn't add up": `<main><div><h4>CSE407</h4><p>75.9%</p><p>Present: 41</p><p>Absent: 13</p><p>Total: 40</p></div></main>`,
+		"no counts":      `<main><div><h4>CSE407</h4><p>77.8%</p></div></main>`,
+		"doesn't add up": `<main><div><h4>CSE407</h4><p>77.8%</p><p>Present: 42</p><p>Absent: 12</p><p>Total: 40</p></div></main>`,
 	} {
 		if _, err := auris.ReadAttendance(strings.NewReader(page)); !errors.Is(err, auris.ErrChanged) {
 			t.Errorf("%s: err = %v, want ErrChanged", name, err)
