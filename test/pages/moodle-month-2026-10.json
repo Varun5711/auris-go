@@ -75,7 +75,8 @@
          },
          "url": "https://lms.example.edu/mod/assign/view.php?id=9000",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791570540",
-         "isactionevent": true
+         "isactionevent": false,
+         "action": null
         }
        ],
        "hasevents": true,
@@ -113,9 +114,10 @@
           "id": 801,
           "shortname": "CSE407 Section 1 Monsoon 2026"
          },
-         "url": "https://lms.example.edu/mod/quiz/view.php?id=9001",
+         "url": "https://lms.example.edu/mod/quiz/view.php?id=9002",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791777600",
-         "isactionevent": false
+         "isactionevent": false,
+         "action": null
         },
         {
          "id": 5003,
@@ -132,7 +134,8 @@
          },
          "url": "https://lms.example.edu/mod/quiz/view.php?id=9002",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791778800",
-         "isactionevent": false
+         "isactionevent": false,
+         "action": null
         }
        ],
        "hasevents": true,
@@ -186,7 +189,8 @@
          },
          "url": "https://lms.example.edu/mod/assign/view.php?id=9003",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1792348140",
-         "isactionevent": true
+         "isactionevent": false,
+         "action": null
         }
        ],
        "hasevents": true,
@@ -284,7 +288,8 @@
          },
          "url": "https://lms.example.edu/mod/assign/view.php?id=9004",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793359800",
-         "isactionevent": true
+         "isactionevent": false,
+         "action": null
         }
        ],
        "hasevents": true,

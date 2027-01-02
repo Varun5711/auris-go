@@ -14,7 +14,8 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9000",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791570540",
-  "isactionevent": true
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5002,
@@ -29,9 +30,10 @@
    "id": 801,
    "shortname": "CSE407 Section 1 Monsoon 2026"
   },
-  "url": "https://lms.example.edu/mod/quiz/view.php?id=9001",
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9002",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791777600",
-  "isactionevent": false
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5003,
@@ -48,7 +50,8 @@
   },
   "url": "https://lms.example.edu/mod/quiz/view.php?id=9002",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1791778800",
-  "isactionevent": false
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5004,
@@ -65,7 +68,8 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9003",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1792348140",
-  "isactionevent": true
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5005,
@@ -82,7 +86,8 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9004",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793359800",
-  "isactionevent": true
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5006,
@@ -99,7 +104,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9005",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793683800",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": false
+  }
  },
  {
   "id": 5007,
@@ -116,7 +125,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9006",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793730540",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5008,
@@ -133,7 +146,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9007",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793878200",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5009,
@@ -148,9 +165,10 @@
    "id": 801,
    "shortname": "CSE407 Section 1 Monsoon 2026"
   },
-  "url": "https://lms.example.edu/mod/quiz/view.php?id=9008",
+  "url": "https://lms.example.edu/mod/quiz/view.php?id=9009",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793937600",
-  "isactionevent": false
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5010,
@@ -167,7 +185,8 @@
   },
   "url": "https://lms.example.edu/mod/quiz/view.php?id=9009",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1793938800",
-  "isactionevent": false
+  "isactionevent": false,
+  "action": null
  },
  {
   "id": 5011,
@@ -184,7 +203,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9010",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794025800",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": false
+  }
  },
  {
   "id": 5012,
@@ -201,7 +224,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9011",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794162540",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5013,
@@ -218,7 +245,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9012",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1794767340",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5014,
@@ -235,7 +266,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9013",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795026540",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5015,
@@ -252,7 +287,11 @@
   },
   "url": "https://lms.example.edu/mod/assign/view.php?id=9014",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795199340",
-  "isactionevent": true
+  "isactionevent": true,
+  "action": {
+   "name": "Add submission",
+   "actionable": true
+  }
  },
  {
   "id": 5016,
@@ -264,6 +303,7 @@
   "overdue": false,
   "url": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
   "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795177800",
-  "isactionevent": false
+  "isactionevent": false,
+  "action": null
  }
 ]

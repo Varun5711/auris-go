@@ -39,10 +39,17 @@ type event struct {
 		Short string `json:"shortname"`
 	} `json:"course"`
 	URL string `json:"url"`
+	// Moodle puts an action on what waits for the student, and takes it off once it's handed in. IsAction is there on
+	// every event, so a reply without it says nothing.
+	IsAction *bool `json:"isactionevent"`
+	Action   *struct {
+		Actionable *bool `json:"actionable"`
+	} `json:"action"`
 }
 
 // ReadMonth reads one month, soonest first: the month alone, or the Ajax reply around it. A month with
-// nothing due is empty. Quizzes are there twice, as open and close: only the close is kept.
+// nothing due is empty. Quizzes are there twice, as open and close: they're one, due when it closes. One that opened the
+// month before doesn't say when.
 func ReadMonth(r io.Reader) ([]campus.Deadline, error) {
 	b, err := io.ReadAll(r)
 	if err != nil {
@@ -53,9 +60,13 @@ func ReadMonth(r io.Reader) ([]campus.Deadline, error) {
 		return nil, err
 	}
 	var out []campus.Deadline
+	opens := map[string]time.Time{}
 	for _, w := range *m.Weeks {
 		for _, d := range w.Days {
 			for _, e := range d.Events {
+				if e.Type == "open" && e.Start > 0 && e.URL != "" {
+					opens[e.URL] = time.Unix(e.Start, 0).In(campus.India)
+				}
 				if e.Type != "due" && e.Type != "close" {
 					continue
 				}
@@ -64,6 +75,11 @@ func ReadMonth(r io.Reader) ([]campus.Deadline, error) {
 				}
 				out = append(out, deadlineOf(e))
 			}
+		}
+	}
+	for i, d := range out {
+		if at := opens[d.URL]; at.Before(d.Due) {
+			out[i].Opens = at
 		}
 	}
 	slices.SortStableFunc(out, func(a, b campus.Deadline) int { return a.Due.Compare(b.Due) })
@@ -96,11 +112,26 @@ func monthOf(b []byte) (month, error) {
 }
 
 func deadlineOf(e event) campus.Deadline {
-	d := campus.Deadline{ID: e.ID, Title: title(e.Name), Code: CodeOf(e.Course.Short), Course: e.Course.Short, Kind: kindOf(e), Due: time.Unix(e.Start, 0).In(campus.India)}
+	d := campus.Deadline{ID: e.ID, Title: title(e.Name), Code: CodeOf(e.Course.Short), Course: e.Course.Short, Kind: kindOf(e), Due: time.Unix(e.Start, 0).In(campus.India), Work: workOf(e)}
 	if strings.HasPrefix(e.URL, "https://") {
 		d.URL = e.URL
 	}
 	return d
+}
+
+// workOf is only known for assignments: a quiz has no action once it's closed, whether it was taken or not.
+func workOf(e event) campus.Work {
+	switch {
+	case e.Module != "assign" || e.IsAction == nil:
+		return campus.WorkUnknown
+	case e.Action == nil:
+		return campus.WorkIn
+	case e.Action.Actionable == nil:
+		return campus.WorkUnknown
+	case *e.Action.Actionable:
+		return campus.WorkOpen
+	}
+	return campus.WorkNowhere
 }
 
 // title is the name without what Moodle adds: "Essay 1 is due", "Quiz 2 closes".

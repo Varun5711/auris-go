@@ -42,6 +42,56 @@ func TestReadMonth(t *testing.T) {
 	}
 }
 
+// What Moodle says of each thing: handed in, still waiting, done in the room, or nothing at all. Every quiz says when it
+// opens.
+func TestReadMonthWork(t *testing.T) {
+	for page, want := range map[string]map[string]campus.Work{
+		"10": {"Assignment 1: Sockets": campus.WorkIn, "Essay 1": campus.WorkIn, "Quiz 1": campus.WorkUnknown},
+		"11": {"Assignment 2: Routing": campus.WorkOpen, "Prototype Review": campus.WorkNowhere, "In-Class Learning and Activities for Week 13": campus.WorkNowhere, "Quiz 2": campus.WorkUnknown},
+	} {
+		b, err := os.ReadFile("../pages/moodle-month-2026-" + page + ".json")
+		if err != nil {
+			t.Fatal(err)
+		}
+		got, err := moodle.ReadMonth(strings.NewReader(string(b)))
+		if err != nil {
+			t.Fatal(err)
+		}
+		seen := 0
+		for _, d := range got {
+			if w, ok := want[d.Title]; ok {
+				seen++
+				if d.Work != w {
+					t.Errorf("%s: work = %q, want %q", d.Title, d.Work, w)
+				}
+			}
+			if d.Kind == campus.DueQuiz && d.Due.Sub(d.Opens) != 20*time.Minute {
+				t.Errorf("%s opens %v and closes %v, want 20 minutes", d.Title, d.Opens, d.Due)
+			}
+		}
+		if seen != len(want) {
+			t.Errorf("month %s: %d of %d seen", page, seen, len(want))
+		}
+	}
+}
+
+// Nothing is called handed in unless Moodle speaks of actions at all.
+func TestReadMonthWorkUnsaid(t *testing.T) {
+	for more, want := range map[string]campus.Work{
+		``:                       campus.WorkUnknown,
+		`,"action":null`:         campus.WorkUnknown,
+		`,"isactionevent":false`: campus.WorkIn,
+		`,"isactionevent":true,"action":{"name":"Add submission"}`:                    campus.WorkUnknown,
+		`,"isactionevent":true,"action":{"name":"Add submission","actionable":true}`:  campus.WorkOpen,
+		`,"isactionevent":true,"action":{"name":"Add submission","actionable":false}`: campus.WorkNowhere,
+	} {
+		got, err := moodle.ReadMonth(strings.NewReader(`{"weeks":[{"days":[{"events":[{"id":1,"name":"Essay is due","modulename":"assign","eventtype":"due","timestart":1793683800` + more + `}]}]}]}`))
+		if err != nil || len(got) != 1 || got[0].Work != want {
+			t.Errorf("%s: %+v, %v; want %q", more, got, err, want)
+		}
+	}
+}
+
 // A month alone reads like the whole reply; one with nothing due is empty, not an error.
 func TestReadMonthEmptyAndRefused(t *testing.T) {
 	if got, err := moodle.ReadMonth(strings.NewReader(`{"weeks":[{"days":[{"events":[]}]}]}`)); err != nil || len(got) != 0 {

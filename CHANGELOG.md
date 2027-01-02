@@ -2,6 +2,10 @@
 
 Versions follow [semantic versioning](https://semver.org). Until 1.0.0 a minor version can change names.
 
+## 0.2.0 (2 January 2027)
+- `campus.Deadline` has `Work`: whether Moodle has an assignment, still waits for it, or takes nothing for it. It's empty when Moodle doesn't say.
+- It has `Opens` too: when a quiz can be started.
+
 ## 0.1.1 (2 January 2027)
 Other numbers in two of the tests. The packages are the same.
 

@@ -616,38 +616,45 @@ func reportPage(c course) string {
 }
 
 type event struct {
-	ID         int            `json:"id"`
-	Name       string         `json:"name"`
-	Module     string         `json:"modulename"`
-	Type       string         `json:"eventtype"`
-	Start      int64          `json:"timestart"`
-	Sort       int64          `json:"timesort"`
-	Overdue    bool           `json:"overdue"`
-	Course     map[string]any `json:"course,omitempty"`
-	URL        string         `json:"url"`
-	ViewURL    string         `json:"viewurl"`
-	Actionable bool           `json:"isactionevent"`
+	ID       int            `json:"id"`
+	Name     string         `json:"name"`
+	Module   string         `json:"modulename"`
+	Type     string         `json:"eventtype"`
+	Start    int64          `json:"timestart"`
+	Sort     int64          `json:"timesort"`
+	Overdue  bool           `json:"overdue"`
+	Course   map[string]any `json:"course,omitempty"`
+	URL      string         `json:"url"`
+	ViewURL  string         `json:"viewurl"`
+	IsAction bool           `json:"isactionevent"`
+	Action   *action        `json:"action"`
+}
+
+// action is what Moodle asks of the student: nil once it's handed in.
+type action struct {
+	Name       string `json:"name"`
+	Actionable bool   `json:"actionable"`
 }
 
 func events() []event {
 	var out []event
-	for i, e := range []struct{ code, name, module, kind, at string }{
-		{"CSE332", "Assignment 1: Sockets is due", "assign", "due", "2026-10-09 23:59"},
-		{"CSE407", "Quiz 1 opens", "quiz", "open", "2026-10-12 09:30"},
-		{"CSE407", "Quiz 1 closes", "quiz", "close", "2026-10-12 09:50"},
-		{"FAC121", "Essay 1 is due", "assign", "due", "2026-10-18 23:59"},
-		{"MAT277", "Problem Set 5 is due", "assign", "due", "2026-10-30 17:00"},
-		{"CSE407", "In-Class Learning and Activities for Week 13 is due", "assign", "due", "2026-11-03 11:00"},
-		{"CSE332", "Assignment 2: Routing is due", "assign", "due", "2026-11-03 23:59"},
-		{"MAT277", "Problem Set 6 is due", "assign", "due", "2026-11-05 17:00"},
-		{"CSE407", "Quiz 2 opens", "quiz", "open", "2026-11-06 09:30"},
-		{"CSE407", "Quiz 2 closes", "quiz", "close", "2026-11-06 09:50"},
-		{"ENR215", "Prototype Review is due", "assign", "due", "2026-11-07 10:00"},
-		{"CSE350", "Term Project Proposal is due", "assign", "due", "2026-11-08 23:59"},
-		{"FAC121", "Essay 2 is due", "assign", "due", "2026-11-15 23:59"},
-		{"CSE407", "OS Project: Scheduler is due", "assign", "due", "2026-11-18 23:59"},
-		{"CSE350", "Term Project Report is due", "assign", "due", "2026-11-20 23:59"},
-		{"", "Library books return", "", "site", "2026-11-20 18:00"},
+	for i, e := range []struct{ code, name, module, kind, at, work string }{
+		{"CSE332", "Assignment 1: Sockets is due", "assign", "due", "2026-10-09 23:59", "in"},
+		{"CSE407", "Quiz 1 opens", "quiz", "open", "2026-10-12 09:30", ""},
+		{"CSE407", "Quiz 1 closes", "quiz", "close", "2026-10-12 09:50", ""},
+		{"FAC121", "Essay 1 is due", "assign", "due", "2026-10-18 23:59", "in"},
+		{"MAT277", "Problem Set 5 is due", "assign", "due", "2026-10-30 17:00", "in"},
+		{"CSE407", "In-Class Learning and Activities for Week 13 is due", "assign", "due", "2026-11-03 11:00", "room"},
+		{"CSE332", "Assignment 2: Routing is due", "assign", "due", "2026-11-03 23:59", "open"},
+		{"MAT277", "Problem Set 6 is due", "assign", "due", "2026-11-05 17:00", "open"},
+		{"CSE407", "Quiz 2 opens", "quiz", "open", "2026-11-06 09:30", ""},
+		{"CSE407", "Quiz 2 closes", "quiz", "close", "2026-11-06 09:50", ""},
+		{"ENR215", "Prototype Review is due", "assign", "due", "2026-11-07 10:00", "room"},
+		{"CSE350", "Term Project Proposal is due", "assign", "due", "2026-11-08 23:59", "open"},
+		{"FAC121", "Essay 2 is due", "assign", "due", "2026-11-15 23:59", "open"},
+		{"CSE407", "OS Project: Scheduler is due", "assign", "due", "2026-11-18 23:59", "open"},
+		{"CSE350", "Term Project Report is due", "assign", "due", "2026-11-20 23:59", "open"},
+		{"", "Library books return", "", "site", "2026-11-20 18:00", ""},
 	} {
 		t, err := time.ParseInLocation("2006-01-02 15:04", e.at, ist)
 		if err != nil {
@@ -655,9 +662,15 @@ func events() []event {
 		}
 		id := 5001 + i
 		view := fmt.Sprintf("https://lms.example.edu/calendar/view.php?view=day&time=%d", t.Unix())
-		ev := event{ID: id, Name: e.name, Module: e.module, Type: e.kind, Start: t.Unix(), Sort: t.Unix(), ViewURL: view, URL: view, Actionable: e.kind == "due"}
+		ev := event{ID: id, Name: e.name, Module: e.module, Type: e.kind, Start: t.Unix(), Sort: t.Unix(), ViewURL: view, URL: view, IsAction: e.work == "open" || e.work == "room"}
+		if ev.IsAction {
+			ev.Action = &action{Name: "Add submission", Actionable: e.work == "open"}
+		}
 		if e.module != "" {
 			ev.URL = fmt.Sprintf("https://lms.example.edu/mod/%s/view.php?id=%d", e.module, 9000+i)
+		}
+		if e.kind == "open" {
+			ev.URL = fmt.Sprintf("https://lms.example.edu/mod/%s/view.php?id=%d", e.module, 9001+i) // the page it closes on
 		}
 		for _, c := range courses {
 			if c.code == e.code {
