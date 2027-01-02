@@ -29,5 +29,6 @@ type Topic struct {
 	Session string // "1", or "1-4"
 	Title   string
 	Detail  string
+	Reading string // what to read for it, as written: "Chapter 9"; empty when nothing is listed
 	Dates   string // as written; often blank
 }

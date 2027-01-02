@@ -36,7 +36,7 @@ func ReadOutline(r io.Reader) (campus.Outline, error) {
 		return out, nil
 	}
 	out.Topics, err = read(doc, topics, "topics", func(_ table, r row) (campus.Topic, bool, error) {
-		t := campus.Topic{Session: r.text("Session"), Title: r.text("Topic Title"), Detail: r.text("Topic & Subtopic"), Dates: r.text("Important Dates")}
+		t := campus.Topic{Session: r.text("Session"), Title: r.text("Topic Title"), Detail: r.text("Topic & Subtopic"), Reading: r.text("Readings"), Dates: r.text("Important Dates")}
 		return t, t.Title != "" || t.Detail != "", nil
 	})
 	return out, err

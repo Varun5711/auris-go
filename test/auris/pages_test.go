@@ -74,7 +74,7 @@ func TestReadOutline(t *testing.T) {
 	if len(got.Parts) != 6 || sum != 100 {
 		t.Errorf("%d parts worth %v, want 6 worth 100", len(got.Parts), sum)
 	}
-	if len(got.Topics) != 8 || got.Topics[1].Title != "CPU scheduling" || got.Topics[1].Detail == "" {
+	if len(got.Topics) != 8 || got.Topics[1].Title != "CPU scheduling" || got.Topics[1].Detail == "" || got.Topics[1].Reading != "Course reader, part 2" {
 		t.Errorf("topics = %+v", got.Topics)
 	}
 }

@@ -2,6 +2,9 @@
 
 Versions follow [semantic versioning](https://semver.org). Until 1.0.0 a minor version can change names.
 
+## 0.4.0 (2 January 2027)
+- `campus.Topic` has `Reading`: what the outline lists to read for a session, as written.
+
 ## 0.3.0 (2 January 2027)
 - `auris.ReadNextSemester` reads what the student is registered for in the semester to come: sections, class times and exams.
 
