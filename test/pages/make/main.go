@@ -198,6 +198,7 @@ func run() error {
 		"auris-courses":    coursesPage(),
 		"auris-attendance": attendancePage(),
 		"auris-timetable":  timetablePage(),
+		"auris-next":       nextPage(),
 		"auris-exams":      examsPage(),
 		"auris-marks":      marksPage(),
 		"auris-grades":     gradesPage(),
@@ -437,6 +438,32 @@ func timetablePage() string {
 }
 
 func at(s string) string { return date(s).Format("Jan 02, 2006") }
+
+// nextPage is the courses tab for the semester to come: what's registered, with its times and exam.
+func nextPage() string {
+	var rows [][]string
+	for _, c := range []struct {
+		code, name, section, times, exam string
+		credits                          float64
+	}{
+		{"CSE424", "Compilers", "Section 2", "Mon 08:00–09:30|Wed 08:00–09:30|Thu 08:00–10:00", "Tue, 4 May 2027, 14:00", 4},
+		{"CSE436", "Data Mining", "Section 1", "Tue 09:30–11:00|Thu 14:00–15:30", "Tue, 4 May 2027, 09:30", 4},
+		{"MAT284", "Number Theory", "Section 1", "Mon 14:00–15:30|Wed 14:00–15:30", "Fri, 7 May 2027, 09:30", 3},
+		{"ECO217", "Game Theory", "Section 1", "Mon 11:00–12:30|Wed 12:30–14:00", "Mon, 10 May 2027, 14:00", 3},
+		{"HSS236", "Indian Cinema", "Section 3", "Tue 11:00–12:30|Thu 11:00–12:30", "Not scheduled yet", 3},
+		{"ENR322", "Product Studio", "Section 1", "", "Not scheduled yet", 1.5},
+	} {
+		var li page
+		for t := range strings.FieldsFuncSeq(c.times, func(r rune) bool { return r == '|' }) {
+			li.f("<div>%s<span>(6 Jan – 18 Apr 2027)</span></div>", t)
+		}
+		rows = append(rows, []string{fmt.Sprintf("<div>%s</div><div>%s</div><a href=\"#\"><i></i>View outline</a>", c.code, c.name), fmt.Sprintf("%g", c.credits), fmt.Sprintf("<div>%s</div>%s", c.section, li.String()), c.exam, "<span>None</span>", "<span>None</span>"})
+	}
+	return fmt.Sprintf("<main><h1>Courses</h1><h2>Winter Semester 2027</h2><p>Registration has closed.</p>\n<h3>Registered Courses</h3>\n%s<h3>My Course Schedule</h3>\n%s<h3>My Preferences</h3>\n%s<h3>My Exam Clash Requests</h3>\n</main>",
+		table("", "Course|Credits|Section and class times|End-semester exam|Prerequisite|Antirequisite", rows),
+		table("", "Time|Mon|Tue|Wed|Thu|Fri", [][]string{{"08:00", "CSE424 Section 2", "", "CSE424 Section 2", "CSE424 Section 2", ""}}),
+		table("", "#|Course|Section|Added|Dropped", [][]string{{"1", "CSE424 Compilers", "Section 2", "09 Dec 2026, 10:15", ""}, {"2", "MUS112 Choir", "Section 1", "09 Dec 2026, 10:21", "11 Dec 2026, 16:40"}}))
+}
 
 func examsPage() string {
 	var end, mid [][]string

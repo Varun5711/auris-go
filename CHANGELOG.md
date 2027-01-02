@@ -2,6 +2,9 @@
 
 Versions follow [semantic versioning](https://semver.org). Until 1.0.0 a minor version can change names.
 
+## Unreleased
+- `auris.ReadNextSemester` reads what the student is registered for in the semester to come: sections, class times and exams.
+
 ## 0.2.0 (2 January 2027)
 - `campus.Deadline` has `Work`: whether Moodle has an assignment, still waits for it, or takes nothing for it. It's empty when Moodle doesn't say.
 - It has `Opens` too: when a quiz can be started.
