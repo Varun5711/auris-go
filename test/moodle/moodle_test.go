@@ -46,8 +46,8 @@ func TestReadMonth(t *testing.T) {
 // opens.
 func TestReadMonthWork(t *testing.T) {
 	for page, want := range map[string]map[string]campus.Work{
-		"10": {"Assignment 1: Sockets": campus.WorkIn, "Essay 1": campus.WorkIn, "Quiz 1": campus.WorkUnknown},
-		"11": {"Assignment 2: Routing": campus.WorkOpen, "Prototype Review": campus.WorkNowhere, "In-Class Learning and Activities for Week 13": campus.WorkNowhere, "Quiz 2": campus.WorkUnknown},
+		"10": {"Assignment 1: Sockets": campus.WorkIn, "Essay 1": campus.WorkIn, "Problem Set 5": campus.WorkOpen, "Quiz 1": campus.WorkUnknown},
+		"11": {"Assignment 2: Routing": campus.WorkOpen, "Prototype Review": campus.WorkNowhere, "OS Project: Scheduler": campus.WorkIn, "In-Class Learning and Activities for Week 13": campus.WorkNowhere, "Quiz 2": campus.WorkUnknown},
 	} {
 		b, err := os.ReadFile("../pages/moodle-month-2026-" + page + ".json")
 		if err != nil {

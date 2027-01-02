@@ -305,11 +305,8 @@
          },
          "url": "https://lms.example.edu/mod/assign/view.php?id=9013",
          "viewurl": "https://lms.example.edu/calendar/view.php?view=day\u0026time=1795026540",
-         "isactionevent": true,
-         "action": {
-          "name": "Add submission",
-          "actionable": true
-         }
+         "isactionevent": false,
+         "action": null
         }
        ],
        "hasevents": true,

@@ -643,7 +643,7 @@ func events() []event {
 		{"CSE407", "Quiz 1 opens", "quiz", "open", "2026-10-12 09:30", ""},
 		{"CSE407", "Quiz 1 closes", "quiz", "close", "2026-10-12 09:50", ""},
 		{"FAC121", "Essay 1 is due", "assign", "due", "2026-10-18 23:59", "in"},
-		{"MAT277", "Problem Set 5 is due", "assign", "due", "2026-10-30 17:00", "in"},
+		{"MAT277", "Problem Set 5 is due", "assign", "due", "2026-10-30 17:00", "open"},
 		{"CSE407", "In-Class Learning and Activities for Week 13 is due", "assign", "due", "2026-11-03 11:00", "room"},
 		{"CSE332", "Assignment 2: Routing is due", "assign", "due", "2026-11-03 23:59", "open"},
 		{"MAT277", "Problem Set 6 is due", "assign", "due", "2026-11-05 17:00", "open"},
@@ -652,7 +652,7 @@ func events() []event {
 		{"ENR215", "Prototype Review is due", "assign", "due", "2026-11-07 10:00", "room"},
 		{"CSE350", "Term Project Proposal is due", "assign", "due", "2026-11-08 23:59", "open"},
 		{"FAC121", "Essay 2 is due", "assign", "due", "2026-11-15 23:59", "open"},
-		{"CSE407", "OS Project: Scheduler is due", "assign", "due", "2026-11-18 23:59", "open"},
+		{"CSE407", "OS Project: Scheduler is due", "assign", "due", "2026-11-18 23:59", "in"},
 		{"CSE350", "Term Project Report is due", "assign", "due", "2026-11-20 23:59", "open"},
 		{"", "Library books return", "", "site", "2026-11-20 18:00", ""},
 	} {
